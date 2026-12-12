@@ -4,6 +4,12 @@ An interactive, mobile-responsive tutorial website and Progressive Web App (PWA)
 
 ---
 
+## Live Demo
+
+https://github.com/user-attachments/assets/7ef2e0e5-8d08-490d-bba8-69ba9ed29adb
+
+---
+
 ## Features & Sections
 
 - **Home:** Introduces GitHub Pages static web hosting, displays live online/offline status, and provides a one-click PWA install button.
