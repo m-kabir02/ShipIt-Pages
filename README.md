@@ -2,8 +2,6 @@
 
 An interactive, mobile-responsive tutorial website and Progressive Web App (PWA) designed to teach beginners how to deploy static websites using GitHub Pages.
 
-**Live Website / PWA:** `https://your-username.github.io/your-repo-name/`
-
 ---
 
 ## Features & Sections
