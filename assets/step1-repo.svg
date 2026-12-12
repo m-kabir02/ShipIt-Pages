@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <rect width="320" height="180" rx="12" fill="#e2e8f0" />
+  <rect x="30" y="25" width="260" height="130" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2" />
+  <text x="50" y="55" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Create a new repository</text>
+  <rect x="50" y="70" width="160" height="24" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+  <text x="58" y="86" font-family="monospace" font-size="12" fill="#334155">my-first-site</text>
+  <circle cx="58" cy="112" r="5" fill="#0d6efd" />
+  <text x="70" y="116" font-family="sans-serif" font-size="12" fill="#0f172a">Public</text>
+  <rect x="50" y="126" width="120" height="22" rx="5" fill="#198754" />
+  <text x="63" y="141" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">Create repository</text>
+</svg>

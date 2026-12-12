@@ -1,0 +1,16 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+}
+
+section, header {
+  scroll-margin-top: 64px;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: contain;
+}

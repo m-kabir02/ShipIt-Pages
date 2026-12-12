@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d6efd" />
+  <title>ShipIt Pages — Learn to Publish on GitHub Pages</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" tabindex="0">
+
+  <!-- Responsive Bootstrap Navigation -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#home">
+        <img src="assets/logo.svg" alt="ShipIt Pages Logo" width="32" height="32" />
+        <span>ShipIt Pages</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#getting-started">Getting Started</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tutorial">Tutorial</a></li>
+          <li class="nav-item"><a class="nav-link" href="#practice">Practice</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tips-resources">Tips &amp; Resources</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. HOME SECTION -->
+  <header id="home" class="hero-section py-5 text-white">
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge bg-info text-dark mb-2">Beginner Web Publishing Skill</span>
+          <h1 class="display-5 fw-bold">Publish Your First Live Website on GitHub Pages</h1>
+          <p class="lead mt-3">
+            Learn how to take local HTML, CSS, and JavaScript files on your computer and deploy them to a free, public HTTPS URL in under 5 minutes. No command-line experience required.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a href="#tutorial" class="btn btn-primary btn-lg">Start Step-by-Step Tutorial</a>
+            <button id="installBtn" class="btn btn-outline-light btn-lg d-none">Install App (PWA)</button>
+          </div>
+          <p id="offlineStatus" class="small mt-3 text-info mb-0">Status: Online &amp; Ready</p>
+        </div>
+        <div class="col-lg-5 text-center">
+          <div class="card bg-dark border-secondary p-3 shadow">
+            <img src="assets/step3-live.svg" alt="Local code turning into a live GitHub Pages URL" class="img-fluid rounded" />
+            <p class="small text-light mt-2 mb-0">From local project folder to live HTTPS website.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. GETTING STARTED SECTION -->
+  <section id="getting-started" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-2">1. Getting Started</h2>
+      <p class="text-muted mb-4">Gather these three essentials before deploying your website.</p>
+
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">A Free GitHub Account</h5>
+              <p class="card-text">Sign up at <strong>github.com</strong>. GitHub hosts static sites directly from public repositories at zero cost.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">A Project Folder with <code>index.html</code></h5>
+              <p class="card-text">Your homepage file <strong>must</strong> be named <code>index.html</code> in lowercase so GitHub Pages loads it automatically.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Modern Web Browser</h5>
+              <p class="card-text">Use Chrome, Edge, or Firefox to upload files, configure repository settings, and verify your live URL.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Annotated Diagram Requirement -->
+      <div class="card shadow-sm p-4">
+        <h4 class="fw-bold mb-2">Annotated Diagram: Anatomy of a GitHub Pages Deployment</h4>
+        <p class="text-muted">Study how your repository structure maps directly to your live web address.</p>
+        <img src="assets/diagram-ui.svg" alt="Annotated diagram showing repository files, Settings Pages tab, branch selector, and live HTTPS URL" class="img-fluid rounded border" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TUTORIAL SECTION -->
+  <section id="tutorial" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-2">2. Step-by-Step Tutorial</h2>
+      <p class="text-muted mb-4">Follow these four steps in order to publish your site.</p>
+
+      <!-- 3 Original Instructional Illustrations -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="assets/step1-repo.svg" class="card-img-top p-3 bg-light" alt="Step 1: Create a new public repository with a README" />
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">Step 1</span>
+              <h5 class="card-title fw-bold">Create a Public Repository</h5>
+              <p class="card-text">Click <strong>+ &rarr; New repository</strong> on GitHub, name it (e.g., <code>my-first-site</code>), keep it <strong>Public</strong>, check <strong>Add a README file</strong>, and click <strong>Create repository</strong>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="assets/step2-upload.svg" class="card-img-top p-3 bg-light" alt="Step 2: Click Add file and upload all project files" />
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">Step 2</span>
+              <h5 class="card-title fw-bold">Upload All Project Files</h5>
+              <p class="card-text">Inside your new repository, click <strong>Add file (+) &rarr; Upload files</strong>, drag all of your project files (<code>index.html</code>, CSS, JS, and <code>assets</code>) into the upload box, and click <strong>Commit changes</strong>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="assets/step3-live.svg" class="card-img-top p-3 bg-light" alt="Step 3: Enable GitHub Pages in Settings" />
+            <div class="card-body">
+              <span class="badge bg-primary mb-2">Step 3</span>
+              <h5 class="card-title fw-bold">Turn On GitHub Pages</h5>
+              <p class="card-text">Open <strong>Settings &rarr; Pages</strong>. Under <em>Build and deployment</em>, select <strong>Deploy from a branch</strong>, choose <code>main</code> / <code>/(root)</code>, and hit <strong>Save</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4 + Captioned Video Demonstration -->
+      <div class="card shadow-sm p-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <span class="badge bg-success mb-2">Step 4 &amp; Captioned Video Demo</span>
+            <h4 class="fw-bold">Verify Your Live URL</h4>
+            <p>Wait 30–60 seconds and refresh the <strong>Settings &rarr; Pages</strong> screen. A banner will appear at the top with your live link:</p>
+            <pre class="bg-dark text-info p-2 rounded"><code>https://username.github.io/repo-name/</code></pre>
+            <p class="small text-muted mb-0">Watch the captioned screen recording on the right to see the full workflow—from creating the repository with a README to viewing the live site.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="ratio ratio-16x9 bg-dark rounded overflow-hidden border">
+              <video controls preload="metadata" poster="assets/diagram-ui.svg">
+                <source src="assets/tutorial-demo.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video.
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PRACTICE SECTION (Interactive Checklist + Quiz) -->
+  <section id="practice" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-2">3. Interactive Practice</h2>
+      <p class="text-muted mb-4">Check off your pre-flight readiness steps and test your knowledge below.</p>
+
+      <div class="row g-4">
+        <!-- Interactive Readiness Checklist -->
+        <div class="col-lg-6">
+          <div class="card h-100 shadow-sm p-4">
+            <h4 class="fw-bold mb-3">Deployment Readiness Checklist</h4>
+            <div class="progress mb-3" style="height: 22px;">
+              <div id="checklistProgress" class="progress-bar bg-success" role="progressbar" style="width: 0%;">0%</div>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input prep-check" type="checkbox" id="chk1" />
+              <label class="form-check-label" for="chk1">Main homepage file is named <code>index.html</code> (all lowercase)</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input prep-check" type="checkbox" id="chk2" />
+              <label class="form-check-label" for="chk2">All image/CSS paths use relative links (e.g., <code>assets/logo.svg</code>)</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input prep-check" type="checkbox" id="chk3" />
+              <label class="form-check-label" for="chk3">Repository visibility is set to <strong>Public</strong></label>
+            </div>
+            <div class="form-check mb-3">
+              <input class="form-check-input prep-check" type="checkbox" id="chk4" />
+              <label class="form-check-label" for="chk4">Branch is set to <code>main</code> and folder to <code>/(root)</code> in Pages settings</label>
+            </div>
+            <button id="resetChecklistBtn" class="btn btn-outline-secondary btn-sm align-self-start">Reset Checklist</button>
+          </div>
+        </div>
+
+        <!-- Interactive Knowledge Quiz -->
+        <div class="col-lg-6">
+          <div class="card h-100 shadow-sm p-4">
+            <h4 class="fw-bold mb-3">Quick Skill Check Quiz</h4>
+            <form id="quizForm">
+              <div class="mb-3">
+                <label class="form-label fw-semibold">1. What must your main HTML file be named for GitHub Pages to load it automatically?</label>
+                <select class="form-select" id="q1" required>
+                  <option value="">Choose an answer...</option>
+                  <option value="home.html">home.html</option>
+                  <option value="index.html">index.html</option>
+                  <option value="main.html">main.html</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">2. Where do you enable GitHub Pages inside your repository?</label>
+                <select class="form-select" id="q2" required>
+                  <option value="">Choose an answer...</option>
+                  <option value="issues">Issues &rarr; Labels</option>
+                  <option value="settings">Settings &rarr; Pages</option>
+                  <option value="pull">Pull Requests &rarr; Compare</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-semibold">3. Which folder option is selected when <code>index.html</code> is at the top level of your repo?</label>
+                <select class="form-select" id="q3" required>
+                  <option value="">Choose an answer...</option>
+                  <option value="root">/(root)</option>
+                  <option value="docs">/docs</option>
+                  <option value="src">/src</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary">Check Answers</button>
+              <div id="quizFeedback" class="mt-3 fw-semibold"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TIPS & RESOURCES SECTION -->
+  <section id="tips-resources" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-2">4. Tips &amp; Resources</h2>
+      <p class="text-muted mb-4">Avoid common first-time deployment mistakes and explore official docs.</p>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 border-warning shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Common Beginner Mistakes to Avoid</h5>
+              <ul class="mb-0">
+                <li class="mb-2"><strong>Capitalized file names:</strong> GitHub servers are case-sensitive. <code>Index.html</code> or <code>Logo.PNG</code> will break if your HTML links to lowercase names.</li>
+                <li class="mb-2"><strong>Hardcoded C:\ or /Users/ paths:</strong> Always use relative paths like <code>styles.css</code> instead of local computer folder paths.</li>
+                <li><strong>Not waiting for the build:</strong> Changes usually take 30–60 seconds to go live after committing; do a hard refresh (<code>Ctrl+Shift+R</code> / <code>Cmd+Shift+R</code>).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 border-info shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Helpful Learning Resources</h5>
+              <ul class="mb-0">
+                <li class="mb-2"><a href="https://docs.github.com/en/pages/quickstart" target="_blank" rel="noopener">GitHub Pages Official Quickstart Guide</a></li>
+                <li class="mb-2"><a href="https://education.github.com/" target="_blank" rel="noopener">GitHub Education Student Developer Pack</a></li>
+                <li><a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" rel="noopener">Bootstrap 5 Documentation</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light py-4 text-center">
+    <div class="container">
+      <p class="mb-0 small">ShipIt Pages &bull; Interactive Skill Tutorial &amp; Offline-Capable Progressive Web App</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
